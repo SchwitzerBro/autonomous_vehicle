@@ -1,0 +1,5 @@
+on_board/wlan_config.h
+on_board/build/
+on_board/.vscode/
+.vscode/
+offboard/.venv/
